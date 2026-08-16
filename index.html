@@ -1,0 +1,2345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Superminds — mobile AI products, product philosophy, and the people behind the products.">
+  <title>Superminds — Mobile AI Products</title>
+
+  <style>
+  /* ===== HERO — original source ===== */
+  
+:root{--accent:#EC672C;--accent-hover:#ABFC4F;--text:#fff;--muted:rgba(255,255,255,.84);--nav:96px;--max:1440px;--gutter:clamp(20px,3.4vw,64px);--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#08080b;font-family:"Poppins","Avenir Next","Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}body{color:var(--text)}body.menu-open{overflow:hidden}a{color:inherit;text-decoration:none}button,a{font:inherit}img,video,svg{display:block}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.hero{position:relative;isolation:isolate;min-height:100vh;min-height:100svh;overflow:hidden;background:#15151a}.hero__video,.hero__overlay,.hero__vignette{position:absolute;inset:0}.hero__video{z-index:-4;width:100%;height:100%;object-fit:cover;object-position:center;background:#15151a}.hero__overlay{z-index:-3;background:linear-gradient(180deg,rgba(0,0,0,.5),rgba(0,0,0,.27) 42%,rgba(0,0,0,.53))}.hero__vignette{z-index:-2;background:radial-gradient(circle at 50% 47%,rgba(0,0,0,.02),rgba(0,0,0,.1) 45%,rgba(0,0,0,.38));pointer-events:none}
+.site-header{position:absolute;inset:0 0 auto;z-index:20;height:var(--nav)}.nav{width:min(100%,var(--max));height:100%;margin:0 auto;padding-inline:var(--gutter);display:grid;grid-template-columns:1fr auto 1fr;align-items:center}.brand{justify-self:start;display:inline-flex;align-items:center}.brand img{width:auto;height:clamp(34px,2.2vw,46px);object-fit:contain}.nav__links{justify-self:center;display:flex;align-items:center;gap:clamp(30px,3vw,54px)}.nav__link{position:relative;padding:10px 0;font-size:17px;font-weight:550;letter-spacing:-.01em;white-space:nowrap}.nav__link:after{content:"";position:absolute;left:0;right:0;bottom:4px;height:2px;border-radius:99px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .26s var(--ease)}.nav__link:hover:after,.nav__link:focus-visible:after{transform:scaleX(1);transform-origin:left}.jobs-link{display:inline-flex;align-items:flex-start;gap:6px}.jobs-badge{display:inline-grid;place-items:center;min-width:22px;height:22px;padding-inline:5px;margin-top:-9px;border-radius:999px;background:var(--accent);font-size:11px;font-weight:800;line-height:1;box-shadow:0 5px 16px rgba(233,30,99,.4)}.nav__spacer{justify-self:end;width:46px;height:46px}.menu-toggle{display:none;justify-self:end;width:46px;height:46px;padding:0;border:0;border-radius:50%;color:#fff;background:rgba(255,255,255,.12);backdrop-filter:blur(10px);cursor:pointer}.menu-toggle__lines,.menu-toggle__lines:before,.menu-toggle__lines:after{display:block;width:21px;height:2px;margin:auto;border-radius:10px;background:currentColor;transition:transform .24s ease,opacity .24s ease}.menu-toggle__lines{position:relative}.menu-toggle__lines:before,.menu-toggle__lines:after{content:"";position:absolute;left:0}.menu-toggle__lines:before{top:-7px}.menu-toggle__lines:after{top:7px}.menu-toggle[aria-expanded=true] .menu-toggle__lines{background:transparent}.menu-toggle[aria-expanded=true] .menu-toggle__lines:before{transform:translateY(7px) rotate(45deg)}.menu-toggle[aria-expanded=true] .menu-toggle__lines:after{transform:translateY(-7px) rotate(-45deg)}
+.hero__inner{width:min(100%,var(--max));min-height:100vh;min-height:100svh;margin:0 auto;padding:calc(var(--nav) + 38px) var(--gutter) 84px;display:grid;place-items:center}.hero__content{width:min(1120px,100%);margin-top:24px;text-align:center}.hero__title{margin:0;font-size:clamp(68px,5.2vw,104px);font-weight:800;line-height:1.035;letter-spacing:-.058em;text-wrap:balance}.hero__title-line{display:block;opacity:0;transform:translateY(42px);animation:fade-up .82s var(--ease) forwards}.hero__title-line:nth-child(2){animation-delay:.15s}.hero__subheadline{max-width:900px;margin:clamp(28px,3vw,40px) auto 0;color:var(--muted);font-size:clamp(24px,1.6vw,31px);font-weight:400;line-height:1.45;letter-spacing:-.025em;text-wrap:balance;opacity:0;transform:translateY(28px);animation:fade-up .76s var(--ease) .33s forwards}.hero__cta-wrap{margin-top:clamp(42px,4vw,54px);opacity:0;transform:translateY(24px) scale(.98);animation:cta-in .72s var(--ease) .5s forwards}.hero__cta{display:inline-flex;min-height:64px;padding:18px 40px;align-items:center;justify-content:center;gap:12px;border-radius:999px;background:var(--accent);box-shadow:0 16px 38px rgba(233,30,99,.32),inset 0 1px 0 rgba(255,255,255,.16);font-size:19px;font-weight:650;letter-spacing:-.015em;transition:transform .2s var(--ease),background-color .2s ease,box-shadow .2s ease}.hero__cta:hover{transform:translateY(-2px) scale(1.03);background:var(--accent-hover);box-shadow:0 20px 46px rgba(233,30,99,.39),inset 0 1px 0 rgba(255,255,255,.16)}.hero__cta svg{width:20px;height:20px;stroke:currentColor;transition:transform .2s var(--ease)}.hero__cta:hover svg{transform:translate(3px,-2px)}
+.video-control{position:absolute;right:var(--gutter);bottom:max(28px,env(safe-area-inset-bottom));z-index:4;width:58px;height:58px;padding:0;border:1px solid rgba(255,255,255,.28);border-radius:50%;color:#fff;background:rgba(255,255,255,.13);box-shadow:0 10px 30px rgba(0,0,0,.18);backdrop-filter:blur(13px);cursor:pointer;display:grid;place-items:center;transition:transform .18s ease,background-color .18s ease}.video-control:hover{transform:scale(1.06);background:rgba(255,255,255,.22)}.video-control svg{width:22px;height:22px;fill:currentColor}.video-control .icon-play{display:none;transform:translateX(1px)}.video-control.is-paused .icon-pause{display:none}.video-control.is-paused .icon-play{display:block}.scroll-cue{position:absolute;left:50%;bottom:max(30px,env(safe-area-inset-bottom));z-index:3;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:7px;color:rgba(255,255,255,.76);font-size:11px;font-weight:650;letter-spacing:.18em;text-transform:uppercase}.scroll-cue svg{width:20px;height:20px;stroke:currentColor;animation:bounce 1.8s ease-in-out infinite}
+.mobile-menu{position:fixed;inset:0;z-index:15;padding:calc(var(--nav) + 32px) var(--gutter) max(34px,env(safe-area-inset-bottom));background:rgba(8,8,11,.97);backdrop-filter:blur(18px);opacity:0;visibility:hidden;transform:translateY(-12px);transition:opacity .25s ease,visibility .25s ease,transform .25s var(--ease)}.mobile-menu.is-open{opacity:1;visibility:visible;transform:none}.mobile-menu__inner{min-height:calc(100% - var(--nav));display:flex;flex-direction:column;justify-content:center}.mobile-menu__links{display:flex;flex-direction:column;align-items:flex-start;gap:18px}.mobile-menu__link{display:inline-flex;align-items:flex-start;gap:9px;font-size:clamp(38px,10vw,58px);font-weight:750;line-height:1.12;letter-spacing:-.045em}
+:focus-visible{outline:3px solid #fff;outline-offset:5px}@keyframes fade-up{to{opacity:1;transform:none}}@keyframes cta-in{to{opacity:1;transform:none}}@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+@media(max-width:860px){:root{--nav:78px}.nav{grid-template-columns:1fr auto}.nav__links,.nav__spacer{display:none}.menu-toggle{display:grid;place-items:center}.brand img{height:36px;max-width:250px}.hero__inner{padding-bottom:104px}.hero__title{font-size:clamp(48px,8.5vw,68px)}.hero__subheadline{max-width:680px;font-size:clamp(21px,3vw,26px)}.scroll-cue{display:none}}
+@media(max-width:767px){:root{--gutter:20px}.brand img{height:30px;max-width:220px}.hero__video{object-position:50% center}.hero__inner{padding:calc(var(--nav) + 34px) var(--gutter) 110px}.hero__title{font-size:clamp(42px,12vw,54px);line-height:1.03}.hero__subheadline{margin-top:26px;font-size:19px;line-height:1.5}.hero__cta-wrap{width:100%;margin-top:38px}.hero__cta{width:min(100%,360px);min-height:60px;padding:17px 28px;font-size:18px}.video-control{right:20px;bottom:max(22px,env(safe-area-inset-bottom));width:52px;height:52px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.hero__video{display:none}.hero{background:linear-gradient(rgba(0,0,0,.42),rgba(0,0,0,.54)),#16161b}.scroll-cue{display:none}}
+
+
+  /* ===== PRODUCT DEMOS — exact source + asset-fit refinements ===== */
+  
+:root{--r:#4a1339;--rd:#2e0b23;--ra:#f0a8c4;--rp:#d4537e;--i:#123b7d;--id:#0a2350;--ia:#8fc1ff;--ib:#2b6cb0;--b:#050507;--g:clamp(22px,4vw,64px);--e:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--b);color:#fff;font-family:Poppins,"Avenir Next","Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.product-intro{position:relative;min-height:112vh;overflow:clip}.reelme-intro{background:var(--r)}.interact-intro{background:var(--i)}
+.intro-sticky{position:sticky;top:0;min-height:100vh;min-height:100svh;padding:92px var(--g) 72px;display:grid;place-items:center}
+.product-grid{width:min(100%,1400px);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(290px,.78fr) minmax(0,1.25fr);gap:clamp(38px,4vw,76px);align-items:center}
+.copy{max-width:520px}.icon{width:108px;height:108px;border-radius:25px;object-fit:cover;margin-bottom:26px;box-shadow:0 22px 48px #0004}
+.name{margin:0;font-size:clamp(46px,3.2vw,58px);line-height:1.05;letter-spacing:-.05em}.tag{margin:12px 0 0;font-size:clamp(23px,1.55vw,29px)}.desc{margin:27px 0 0;color:#ffffffe0;font-size:clamp(17px,1.08vw,20px);line-height:1.62}.punch{margin:23px 0 0;font-size:clamp(21px,1.3vw,24px);font-weight:720;line-height:1.42}.reelme-intro .punch em,.reelme-intro .stars{color:var(--ra)}.interact-intro .punch em,.interact-intro .stars{color:var(--ia)}
+.store-row{margin-top:30px;display:flex;flex-wrap:wrap;gap:12px}.store{min-width:168px;min-height:58px;padding:9px 16px;display:inline-flex;align-items:center;gap:12px;border:1px solid #ffffff9e;border-radius:999px;transition:.2s}.store:hover{transform:translateY(-2px);background:#ffffff18}.store svg{width:25px;height:25px;fill:currentColor}.store small{display:block;font-size:9px}.store strong{display:block;margin-top:2px;font-size:16px}
+.web{display:inline-flex;gap:8px;margin-top:26px;padding-top:23px;border-top:1px solid #ffffff33;font-size:clamp(21px,1.42vw,27px);font-weight:650}
+.phone{position:relative;width:clamp(280px,20.5vw,370px);aspect-ratio:.492;margin:auto;filter:drop-shadow(0 30px 45px #0006);will-change:transform,opacity}.screen{position:absolute;inset:2.2% 5.4%;overflow:hidden;border-radius:13%/6.2%;background:#111}.screen img{width:100%;height:100%;object-fit:cover;object-position:top}.frame{position:absolute;inset:0;border:9px solid #b7aca3;border-radius:15.5%/7.9%;box-shadow:inset 0 0 0 2px #ffffff80,inset 0 0 0 5px #18181bea,0 0 0 1px #ffffff33}.frame:before{content:"";position:absolute;top:2%;left:50%;width:31%;height:3.8%;transform:translateX(-50%);border-radius:999px;background:#08080a}
+.proof{max-width:390px;width:100%;justify-self:end}.claim{padding-bottom:27px;border-bottom:1px solid #ffffff33;color:#ffffffb8;font-size:15px}.metric{padding:28px 0 26px;border-bottom:1px solid #ffffff33}.metric:last-child{border-bottom:0}.mv{display:block;font-size:clamp(50px,3.45vw,66px);font-weight:810;line-height:1;letter-spacing:-.055em}.ml{display:block;margin-top:10px;color:#ffffffa6;font-size:12px;font-weight:720;letter-spacing:.15em;text-transform:uppercase}.rating{display:flex;align-items:center;gap:16px}.stars{font-size:22px}
+.fade{opacity:0;transform:translateY(26px);transition:opacity .72s var(--e),transform .72s var(--e);transition-delay:calc(var(--s,0)*90ms)}.product-intro.active .fade{opacity:1;transform:none}
+.showcase{position:relative;min-height:120vh;overflow:clip}.reelme-showcase{background:radial-gradient(circle at 50% 28%,#f0a8c417,transparent 30%),var(--rd)}.interact-showcase{background:radial-gradient(circle at 50% 28%,#8fc1ff19,transparent 30%),var(--id)}.show-sticky{position:sticky;top:0;min-height:100vh;min-height:100svh;padding:84px 0 64px;display:flex;flex-direction:column;justify-content:center;overflow:hidden}.show-head{width:min(100%,1200px);margin:auto;padding:0 var(--g);text-align:center}.eyebrow{margin:0 0 17px;color:#ffffff8a;font-size:12px;font-weight:750;letter-spacing:.18em;text-transform:uppercase;opacity:0;transform:translateY(18px);transition:.7s var(--e)}.headline{max-width:1000px;margin:0 auto;font-size:clamp(40px,5vw,68px);line-height:1.06;letter-spacing:-.055em;opacity:0;transform:translateY(28px);transition:.8s var(--e)}.reelme-showcase em{color:var(--ra);font-family:Georgia,serif}.interact-showcase em{color:var(--ia);font-family:Georgia,serif}.showcase.visible .eyebrow,.showcase.visible .headline{opacity:1;transform:none}
+.viewport{margin-top:clamp(50px,7vh,74px);perspective:1200px}.track{position:relative;left:50%;width:max-content;display:flex;gap:20px;padding:0 10vw;transform:translateX(calc(-50% + var(--drift,0px)));transform-style:preserve-3d;will-change:transform}
+.card{--a:0deg;--y:0px;--sc:1;--x:0px;--d:0s;width:clamp(300px,20vw,380px);aspect-ratio:19/24;flex:none;position:relative;overflow:hidden;border-radius:24px;background:#151016;box-shadow:0 24px 56px #0005;opacity:0;transform:translate3d(var(--x),32px,0) rotateY(0) scale(.94);transform-origin:50% 100%;transition:opacity .72s var(--e),transform .72s var(--e),box-shadow .35s var(--e);transition-delay:var(--d)}.showcase.visible .card{opacity:1;transform:translate3d(0,var(--y),0) rotateY(var(--a)) scale(var(--sc))}.card:hover{z-index:20;transform:translate3d(0,-12px,42px) rotateY(0) scale(1.04)!important;box-shadow:0 34px 76px #0007}.card:nth-child(1){--a:12deg;--y:18px;--x:90px;--d:.36s}.card:nth-child(2){--a:8deg;--y:7px;--x:55px;--d:.28s}.card:nth-child(3){--a:4deg;--y:-5px;--x:25px;--sc:1.02;--d:.18s}.card:nth-child(4){--a:-4deg;--y:-5px;--x:-25px;--sc:1.02;--d:.12s}.card:nth-child(5){--a:-8deg;--y:7px;--x:-55px;--d:.28s}.card:nth-child(6){--a:-12deg;--y:18px;--x:-90px;--d:.36s}
+.media{width:100%;height:100%;object-fit:cover;object-position:top;transition:.55s var(--e)}.card:hover .media{transform:scale(1.035)}.shot:after,.moving:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,#0804082e 72%,#080408c2)}.label{position:absolute;z-index:2;left:18px;right:18px;bottom:17px;display:flex;align-items:flex-end;justify-content:space-between;gap:12px}.label strong{font-size:20px;line-height:1.15}.label span{padding:7px 10px;border:1px solid #ffffff2e;border-radius:999px;background:#08040894;font-size:9px;font-weight:750;letter-spacing:.1em;text-transform:uppercase}
+.flat{padding:38px;display:grid;place-items:center;text-align:center}.rf1{background:radial-gradient(circle at 76% 16%,#ffffff2e,transparent 28%),var(--rp)}.rf2{background:radial-gradient(circle at 18% 14%,#ffffff7a,transparent 28%),var(--ra);color:var(--rd)}.if1{background:radial-gradient(circle at 76% 16%,#ffffff2e,transparent 28%),var(--ib)}.if2{background:radial-gradient(circle at 18% 14%,#ffffff7a,transparent 28%),var(--ia);color:var(--id)}.fn{display:block;margin-bottom:23px;font-size:13px;font-weight:780;letter-spacing:.16em;text-transform:uppercase;opacity:.68}.flat h3{margin:0;font-size:clamp(31px,2.1vw,41px);line-height:.98;letter-spacing:-.06em;text-transform:uppercase}.fs{display:block;margin-top:27px;font-size:clamp(45px,3vw,60px);font-weight:820;line-height:.95}.flat p{max-width:250px;margin:16px auto 0;font-size:15px;font-weight:600;line-height:1.5}
+@media(max-width:1150px){.product-grid{grid-template-columns:minmax(0,1fr) minmax(260px,.72fr);gap:50px}.proof{grid-column:1;justify-self:start;max-width:560px;display:grid;grid-template-columns:repeat(3,1fr);margin-top:28px}.claim{grid-column:1/-1}.metric{border-bottom:0;border-right:1px solid #ffffff33;padding-right:16px}.metric:last-child{border-right:0;padding-left:16px}.phone-col{grid-column:2;grid-row:1/span 2}.card{width:300px}}
+@media(max-width:767px){.product-intro{min-height:auto}.intro-sticky{position:relative;min-height:auto;padding:90px 20px 82px}.product-grid{display:flex;flex-direction:column;align-items:stretch;gap:0}.copy{max-width:none}.phone-col{order:2}.proof{order:3;max-width:none;margin-top:34px;display:grid;grid-template-columns:repeat(3,1fr)}.phone{width:min(70vw,310px);margin:42px auto 35px}.icon{width:84px;height:84px}.name{font-size:43px}.tag{font-size:22px}.desc{font-size:17px}.claim{grid-column:1/-1}.metric{padding:20px 8px 0;text-align:center}.mv{font-size:clamp(28px,8.7vw,40px)}.ml{font-size:9px}.fade{opacity:1;transform:none}.showcase{min-height:auto;overflow:hidden}.show-sticky{position:relative;min-height:auto;padding:82px 0 86px;justify-content:flex-start}.show-head{text-align:left}.headline{font-size:36px}.viewport{margin-top:42px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.track{left:0;transform:none!important;padding:0 24px 12px;gap:16px}.card,.showcase.visible .card{width:75vw;max-width:330px;scroll-snap-align:center;opacity:1;transform:none}}
+
+/* Asset-fit refinements for uploaded production screenshots */
+.reelme-intro .screen img,
+.interact-intro .screen img { object-fit: cover; object-position: top center; }
+
+.interact-showcase .card:nth-child(3) .media,
+.interact-showcase .card:nth-child(4) .media,
+.interact-showcase .card:nth-child(6) .media,
+.reelme-showcase .card:nth-child(3) .media,
+.reelme-showcase .card:nth-child(4) .media,
+.reelme-showcase .card:nth-child(6) .media {
+  object-fit: cover;
+  object-position: top center;
+}
+
+
+  /* ===== PRODUCT PHILOSOPHY — original source ===== */
+  
+    :root {
+      --bg: #fafaf7;
+      --text: #111110;
+      --muted: #6b6a64;
+      --eyebrow: #8a8a82;
+      --ghost: #eceae0;
+      --divider: #e4e2d8;
+      --inactive: #c9c7bd;
+      --accent: #EC672C;
+      --container: 1200px;
+      --gutter: 48px;
+      --ease: cubic-bezier(.22, 1, .36, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: #050507;
+      color: var(--text);
+      font-family:
+        "Poppins",
+        "Avenir Next",
+        "Segoe UI",
+        Helvetica,
+        Arial,
+        sans-serif;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .transition-strip {
+      height: 18vh;
+      min-height: 130px;
+      background: #050507;
+      display: grid;
+      place-items: end start;
+      padding: 0 var(--gutter) 34px;
+      color: rgba(255,255,255,.42);
+      font-size: 12px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    .philosophy {
+      position: relative;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    .container {
+      width: min(100%, var(--container));
+      margin: 0 auto;
+      padding-inline: var(--gutter);
+    }
+
+    /* Manifesto */
+    .manifesto-scroll {
+      position: relative;
+      height: 180vh;
+      min-height: 1200px;
+    }
+
+    .manifesto-pin {
+      position: sticky;
+      top: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 32px;
+      color: var(--eyebrow);
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1.4;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+    }
+
+    .manifesto {
+      max-width: 980px;
+      margin: 0;
+      font-size: clamp(40px, 5.5vw, 76px);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -.045em;
+      text-wrap: balance;
+    }
+
+    .manifesto-word {
+      color: var(--inactive);
+      transition: color 120ms linear;
+    }
+
+    .manifesto-word.is-revealed {
+      color: var(--text);
+    }
+
+    .manifesto-word.is-accent.is-revealed {
+      color: var(--accent);
+      font-style: italic;
+    }
+
+    /* Principles */
+    .principles-wrap {
+      padding-block: 120px;
+    }
+
+    .principles {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--divider);
+    }
+
+    .principle {
+      padding: 48px 40px;
+      opacity: 0;
+      transform: translateY(24px);
+      transition:
+        opacity 700ms var(--ease),
+        transform 700ms var(--ease);
+    }
+
+    .principle:nth-child(1) {
+      padding-left: 0;
+    }
+
+    .principle:nth-child(2),
+    .principle:nth-child(3) {
+      border-left: 1px solid var(--divider);
+    }
+
+    .principle:nth-child(3) {
+      padding-right: 0;
+    }
+
+    .principle.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .principle__index {
+      display: block;
+      margin-bottom: 20px;
+      color: var(--ghost);
+      font-size: 96px;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -.06em;
+      transition: transform 120ms linear;
+      will-change: transform;
+    }
+
+    .principle__title {
+      margin: 0 0 14px;
+      color: var(--text);
+      font-size: 30px;
+      font-weight: 700;
+      line-height: 1.18;
+      letter-spacing: -.035em;
+    }
+
+    .principle__body {
+      max-width: 340px;
+      margin: 0;
+      color: var(--muted);
+      font-size: 18px;
+      font-weight: 400;
+      line-height: 1.65;
+      letter-spacing: -.012em;
+    }
+
+    /* Closing */
+    .closing {
+      padding-block: 140px;
+      border-top: 1px solid var(--divider);
+    }
+
+    .closing__tagline,
+    .closing__cta {
+      opacity: 0;
+      transform: translateY(18px);
+      transition:
+        opacity 700ms var(--ease),
+        transform 700ms var(--ease);
+    }
+
+    .closing.is-visible .closing__tagline,
+    .closing.is-visible .closing__cta {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .closing.is-visible .closing__cta {
+      transition-delay: 100ms;
+    }
+
+    .closing__tagline {
+      margin: 0;
+      font-size: clamp(32px, 3.2vw, 44px);
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: -.04em;
+    }
+
+    .closing__tagline em {
+      color: var(--accent);
+      font-style: italic;
+    }
+
+    .closing__cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 28px;
+      font-size: 17px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+
+    .closing__cta-text {
+      position: relative;
+    }
+
+    .closing__cta-text::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -3px;
+      height: 1px;
+      background: currentColor;
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform .2s ease;
+    }
+
+    .closing__cta-arrow {
+      color: var(--accent);
+      transition: transform .2s ease;
+    }
+
+    .closing__cta:hover .closing__cta-text::after,
+    .closing__cta:focus-visible .closing__cta-text::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    .closing__cta:hover .closing__cta-arrow,
+    .closing__cta:focus-visible .closing__cta-arrow {
+      transform: translate(2px, -2px);
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--text);
+      outline-offset: 5px;
+    }
+
+    /* Tablet */
+    @media (max-width: 1024px) {
+      :root {
+        --gutter: 40px;
+      }
+    }
+
+    @media (max-width: 899px) {
+      .principles {
+        grid-template-columns: 1fr;
+      }
+
+      .principle,
+      .principle:nth-child(1),
+      .principle:nth-child(3) {
+        padding: 42px 0;
+      }
+
+      .principle:nth-child(2),
+      .principle:nth-child(3) {
+        border-left: 0;
+        border-top: 1px solid var(--divider);
+      }
+
+      .principle__body {
+        max-width: 680px;
+      }
+    }
+
+    /* Mobile */
+    @media (max-width: 767px) {
+      :root {
+        --gutter: 24px;
+      }
+
+      .transition-strip {
+        display: none;
+      }
+
+      .manifesto-scroll {
+        height: 100svh;
+        min-height: 760px;
+      }
+
+      .manifesto-pin {
+        position: relative;
+        min-height: 90svh;
+      }
+
+      .eyebrow {
+        margin-bottom: 26px;
+      }
+
+      .manifesto {
+        font-size: 40px;
+        line-height: 1.16;
+      }
+
+      .principles-wrap {
+        padding-block: 80px;
+      }
+
+      .principle,
+      .principle:nth-child(1),
+      .principle:nth-child(3) {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        column-gap: 16px;
+        padding: 34px 0;
+      }
+
+      .principle__index {
+        margin: 2px 0 0;
+        font-size: 40px;
+        letter-spacing: -.04em;
+      }
+
+      .principle__title {
+        margin: 0 0 14px;
+        font-size: 25px;
+      }
+
+      .principle__body {
+        grid-column: 2;
+        font-size: 17px;
+      }
+
+      .closing {
+        padding-block: 80px;
+      }
+
+      .closing__tagline {
+        font-size: 32px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+
+      .manifesto-scroll {
+        height: auto;
+        min-height: 0;
+      }
+
+      .manifesto-pin {
+        position: relative;
+        min-height: 100vh;
+      }
+
+      .manifesto-word {
+        color: var(--text);
+      }
+
+      .manifesto-word.is-accent {
+        color: var(--accent);
+        font-style: italic;
+      }
+
+      .principle,
+      .closing__tagline,
+      .closing__cta {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  
+
+  /* ===== PEOPLE BEHIND THE PRODUCTS — original source ===== */
+  
+    :root {
+      --bg: #07070a;
+      --card: #111116;
+      --text: #ffffff;
+      --muted: rgba(255,255,255,.72);
+      --label: rgba(255,255,255,.48);
+      --line: rgba(255,255,255,.14);
+      --accent: #EC672C;
+      --container: 1280px;
+      --gutter: clamp(22px, 4vw, 64px);
+      --radius: 20px;
+      --ease: cubic-bezier(.22,1,.36,1);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family:
+        "Poppins",
+        "Avenir Next",
+        "Segoe UI",
+        Helvetica,
+        Arial,
+        sans-serif;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    button, a { font: inherit; }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+
+    .team {
+      position: relative;
+      overflow: hidden;
+      padding: 130px 0 110px;
+      background:
+        radial-gradient(circle at 85% 12%, rgba(212,83,126,.11), transparent 26%),
+        var(--bg);
+    }
+
+    .team__header {
+      width: min(100%, var(--container));
+      margin: 0 auto;
+      padding-inline: var(--gutter);
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 40px;
+      align-items: end;
+    }
+
+    .team__eyebrow {
+      margin: 0 0 19px;
+      color: var(--label);
+      font-size: 13px;
+      font-weight: 650;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+
+    .team__title {
+      max-width: 890px;
+      margin: 0;
+      font-size: clamp(52px, 5vw, 72px);
+      font-weight: 780;
+      line-height: 1.02;
+      letter-spacing: -.055em;
+      text-wrap: balance;
+    }
+
+    .team__sub {
+      max-width: 760px;
+      margin: 27px 0 0;
+      color: var(--muted);
+      font-size: clamp(18px, 1.35vw, 22px);
+      line-height: 1.6;
+      letter-spacing: -.015em;
+    }
+
+    .team__controls {
+      display: flex;
+      gap: 12px;
+      padding-bottom: 5px;
+    }
+
+    .team__arrow {
+      width: 58px;
+      height: 58px;
+      border: 1px solid rgba(255,255,255,.42);
+      border-radius: 50%;
+      background: transparent;
+      color: #fff;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition:
+        background-color .2s ease,
+        color .2s ease,
+        transform .2s var(--ease);
+    }
+
+    .team__arrow:hover {
+      background: #fff;
+      color: #09090c;
+      transform: scale(1.04);
+    }
+
+    .team__arrow svg {
+      width: 23px;
+      height: 23px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .team__viewport {
+      margin-top: 66px;
+      overflow-x: auto;
+      overflow-y: hidden;
+      scrollbar-width: none;
+      cursor: grab;
+      overscroll-behavior-x: contain;
+      scroll-snap-type: x proximity;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .team__viewport::-webkit-scrollbar { display: none; }
+    .team__viewport.is-dragging { cursor: grabbing; }
+
+    .team__track {
+      display: flex;
+      gap: 22px;
+      width: max-content;
+      padding-left: max(var(--gutter), calc((100vw - var(--container)) / 2 + var(--gutter)));
+      padding-right: 12vw;
+    }
+
+    .team-card {
+      flex: 0 0 auto;
+      width: 400px;
+      min-height: 560px;
+      overflow: hidden;
+      border-radius: var(--radius);
+      background: var(--card);
+      scroll-snap-align: start;
+      opacity: 0;
+      transform: translateY(26px);
+      transition:
+        opacity .7s var(--ease),
+        transform .7s var(--ease);
+    }
+
+    .team-card.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .team-card__media {
+      position: relative;
+      height: 365px;
+      overflow: hidden;
+      background: #18181d;
+    }
+
+    .team-card__media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .55s var(--ease);
+    }
+
+    .team-card:hover .team-card__media img {
+      transform: scale(1.04);
+    }
+
+    .team-card__body {
+      padding: 25px 26px 29px;
+    }
+
+    .team-card__meta {
+      margin: 0 0 12px;
+      color: var(--label);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    .team-card__name {
+      margin: 0;
+      font-size: 27px;
+      font-weight: 730;
+      line-height: 1.15;
+      letter-spacing: -.035em;
+    }
+
+    .team-card__story {
+      margin: 15px 0 0;
+      color: var(--muted);
+      font-size: 17px;
+      line-height: 1.55;
+      letter-spacing: -.01em;
+    }
+
+    .team-card--wide {
+      width: 610px;
+    }
+
+    .team-card--wide .team-card__media {
+      height: 405px;
+    }
+
+    .team-card--culture {
+      position: relative;
+      min-height: 560px;
+      background: #0d0d12;
+    }
+
+    .team-card--culture .team-card__media {
+      height: 100%;
+      min-height: 560px;
+    }
+
+    .team-card--culture .team-card__media::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 52%, rgba(0,0,0,.78));
+    }
+
+    .team-card--culture .team-card__caption {
+      position: absolute;
+      left: 25px;
+      right: 25px;
+      bottom: 25px;
+      z-index: 2;
+      margin: 0;
+      font-size: 22px;
+      font-weight: 650;
+      line-height: 1.25;
+      letter-spacing: -.025em;
+    }
+
+    .team-card--feature {
+      width: 520px;
+      display: grid;
+      grid-template-rows: 1fr auto;
+      background: #16161d;
+    }
+
+    .team-card--feature .team-card__media {
+      height: 390px;
+    }
+
+    .team-card__badge {
+      position: absolute;
+      top: 18px;
+      left: 18px;
+      z-index: 2;
+      padding: 9px 13px;
+      border-radius: 999px;
+      background: rgba(10,10,13,.72);
+      border: 1px solid rgba(255,255,255,.16);
+      backdrop-filter: blur(10px);
+      color: rgba(255,255,255,.84);
+      font-size: 11px;
+      font-weight: 750;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .team__progress-wrap {
+      width: min(100%, var(--container));
+      margin: 35px auto 0;
+      padding-inline: var(--gutter);
+    }
+
+    .team__progress {
+      height: 2px;
+      background: rgba(255,255,255,.14);
+      overflow: hidden;
+    }
+
+    .team__progress-bar {
+      width: 15%;
+      height: 100%;
+      background: #fff;
+      transform-origin: left;
+      transition: width .12s linear;
+    }
+
+    .team__closing {
+      width: min(100%, var(--container));
+      margin: 76px auto 0;
+      padding: 52px var(--gutter) 0;
+      border-top: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .team__closing-copy {
+      margin: 0;
+      color: var(--muted);
+      font-size: clamp(19px, 1.4vw, 23px);
+      line-height: 1.5;
+    }
+
+    .team__cta {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 18px;
+      font-weight: 680;
+    }
+
+    .team__cta-text {
+      position: relative;
+    }
+
+    .team__cta-text::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -4px;
+      height: 1px;
+      background: currentColor;
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform .2s ease;
+    }
+
+    .team__cta-arrow {
+      color: var(--accent);
+      transition: transform .2s ease;
+    }
+
+    .team__cta:hover .team__cta-text::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    .team__cta:hover .team__cta-arrow {
+      transform: translate(3px, -3px);
+    }
+
+    :focus-visible {
+      outline: 3px solid #fff;
+      outline-offset: 5px;
+    }
+
+    @media (max-width: 900px) {
+      .team {
+        padding-top: 100px;
+      }
+
+      .team__header {
+        grid-template-columns: 1fr;
+      }
+
+      .team__controls {
+        display: none;
+      }
+
+      .team__viewport {
+        margin-top: 48px;
+        scroll-snap-type: x mandatory;
+      }
+
+      .team-card,
+      .team-card--wide,
+      .team-card--feature {
+        width: 78vw;
+        max-width: 430px;
+        min-height: 535px;
+      }
+
+      .team-card__media,
+      .team-card--wide .team-card__media,
+      .team-card--feature .team-card__media {
+        height: 350px;
+      }
+
+      .team-card--culture .team-card__media {
+        min-height: 535px;
+        height: 535px;
+      }
+
+      .team__closing {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .team {
+        padding: 86px 0 78px;
+      }
+
+      .team__title {
+        font-size: 48px;
+      }
+
+      .team__track {
+        gap: 16px;
+        padding-right: 22px;
+      }
+
+      .team-card,
+      .team-card--wide,
+      .team-card--feature {
+        width: 82vw;
+        min-height: 510px;
+      }
+
+      .team-card__media,
+      .team-card--wide .team-card__media,
+      .team-card--feature .team-card__media {
+        height: 330px;
+      }
+
+      .team-card--culture .team-card__media {
+        height: 510px;
+        min-height: 510px;
+      }
+
+      .team-card__body {
+        padding: 22px;
+      }
+
+      .team-card__name {
+        font-size: 24px;
+      }
+
+      .team-card__story {
+        font-size: 16px;
+      }
+
+      .team__closing {
+        margin-top: 58px;
+        padding-top: 38px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+
+      .team-card {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  
+  </style>
+
+<style id="master-revision-overrides">
+:root{
+  --sm-orange:#EC672C;
+  --sm-lime:#ABFC4F;
+  --sm-black:#050505;
+  --sm-offwhite:#FAFAF7;
+  --sm-pad:clamp(24px,4vw,72px);
+}
+
+/* Shared rhythm */
+.product-intro .intro-sticky,
+.philosophy .container,
+.team__header,
+.team__progress-wrap,
+.team__closing{
+  padding-left:var(--sm-pad);
+  padding-right:var(--sm-pad);
+}
+
+/* Hero logo: clean white transparent asset */
+.brand img{
+  height:clamp(40px,2.4vw,48px);
+  width:auto;
+  max-width:min(330px,42vw);
+  object-fit:contain;
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+}
+
+/* Brand accents */
+.jobs-badge{
+  background:var(--sm-orange);
+  box-shadow:none;
+}
+.reelme-intro .punch em,
+.interact-intro .punch em,
+.reelme-showcase .headline em{
+  color:var(--sm-lime)!important;
+}
+.reelme-showcase .rf1{background:var(--sm-orange)!important;color:#fff!important;}
+.reelme-showcase .rf2{background:var(--sm-lime)!important;color:#161616!important;}
+.reelme-intro .stars{color:var(--sm-lime)!important;}
+.interact-intro .stars{color:var(--sm-lime)!important;}
+
+/* Supplied product logo assets */
+.reelme-intro .icon{
+  object-fit:contain!important;
+  background:transparent;
+}
+.interact-intro .icon{
+  width:190px;
+  height:76px;
+  border-radius:0;
+  object-fit:contain!important;
+  background:transparent;
+  box-shadow:none;
+}
+
+/* Major CTA layered signature */
+.hero__cta,
+.sm-layered-btn{
+  position:relative;
+  isolation:isolate;
+  z-index:0;
+  background:#fff;
+  color:#090909;
+  box-shadow:none!important;
+  transition:transform .26s ease-out,color .26s ease-out,background-color .26s ease-out;
+}
+.hero__cta::before,.hero__cta::after,
+.sm-layered-btn::before,.sm-layered-btn::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:inherit;
+  z-index:-1;
+  transition:transform .26s ease-out;
+}
+.hero__cta::before,.sm-layered-btn::before{
+  background:var(--sm-orange);
+  transform:translate(5px,5px);
+}
+.hero__cta::after,.sm-layered-btn::after{
+  background:var(--sm-lime);
+  transform:translate(-5px,3px);
+}
+.hero__cta:hover,
+.sm-layered-btn:hover{
+  transform:translateY(-3px);
+  background:#fff;
+}
+.hero__cta:hover::before,.sm-layered-btn:hover::before{transform:translate(7px,7px);}
+.hero__cta:hover::after,.sm-layered-btn:hover::after{transform:translate(-7px,4px);}
+.hero__cta:hover svg{transform:translate(4px,-3px);}
+.sm-layered-btn:hover .sm-btn-arrow{transform:translateX(4px);}
+
+/* Product philosophy brand treatment */
+.philosophy{
+  background:var(--sm-offwhite);
+}
+.philosophy .manifesto-word.is-accent.is-revealed,
+.philosophy .manifesto-word.is-accent{
+  color:var(--sm-lime)!important;
+}
+.philosophy .closing__tagline em{
+  color:var(--sm-lime)!important;
+}
+.philosophy .closing__cta-arrow{
+  color:var(--sm-orange)!important;
+}
+.philosophy .closing__cta-text::after{
+  background:var(--sm-orange)!important;
+}
+
+/* People Behind the Products: light documentary chapter */
+.team{
+  color:#111110;
+  background:var(--sm-offwhite)!important;
+  box-shadow:inset 0 1px 0 rgba(17,17,16,.08);
+}
+.team__eyebrow{color:#77776f;}
+.team__sub,.team-card__story,.team__closing-copy{color:#5f5f59;}
+.team__arrow{
+  border-color:rgba(17,17,16,.28);
+  color:#111110;
+}
+.team__arrow:hover{
+  background:#111110;
+  color:#fff;
+}
+.team-card{
+  background:#fff;
+  box-shadow:0 1px 0 rgba(17,17,16,.08);
+}
+.team-card--culture,.team-card--feature{background:#efefe9;}
+.team-card__meta{color:#77776f;}
+.team__progress{background:rgba(17,17,16,.12);}
+.team__progress-bar{background:#111110;}
+.team__closing{border-color:rgba(17,17,16,.14);}
+.team__cta-arrow{color:var(--sm-orange)!important;}
+.team__cta-text::after{background:var(--sm-orange)!important;}
+.team :focus-visible{outline-color:#111110;}
+
+/* FINAL BRAND CLOSING */
+.brand-closing{
+  position:relative;
+  min-height:110vh;
+  overflow:hidden;
+  background:#000;
+  color:#fff;
+  box-shadow:0 -50px 110px rgba(0,0,0,.18);
+}
+.closing-cta-wrap{
+  padding:80px var(--sm-pad) 0;
+}
+.closing-cta-wrap::before{
+  content:"";
+  display:block;
+  height:100%;
+}
+.closing-cta-strip{
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:34px;
+  padding:34px 38px;
+  border-radius:20px;
+  background:var(--sm-lime);
+  color:#080808;
+  isolation:isolate;
+}
+.closing-cta-strip::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:inherit;
+  background:var(--sm-orange);
+  transform:translate(7px,7px);
+  z-index:-1;
+}
+.closing-cta-copy{
+  margin:0;
+  font-size:clamp(30px,3vw,48px);
+  font-weight:700;
+  line-height:1.05;
+  letter-spacing:-.045em;
+}
+.closing-partner-btn{
+  flex:0 0 auto;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  min-height:58px;
+  padding:16px 26px;
+  border-radius:999px;
+  background:#090909;
+  color:#fff;
+  font-size:17px;
+  font-weight:700;
+}
+.closing-partner-btn::before{background:var(--sm-orange);}
+.closing-partner-btn::after{background:var(--sm-lime);}
+.closing-partner-btn:hover{background:#090909;color:#fff;}
+.sm-btn-arrow{transition:transform .26s ease-out;}
+
+.site-footer{
+  padding:76px var(--sm-pad) 42px;
+}
+.footer-grid{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:48px;
+}
+.footer-col{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+}
+.footer-label{
+  margin:0 0 20px;
+  color:rgba(255,255,255,.42);
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.07em;
+}
+.footer-col a{
+  position:relative;
+  padding:2px 0;
+  color:#fff;
+  font-size:18px;
+  line-height:1.65;
+  font-weight:500;
+  transition:color .22s ease-out;
+}
+.footer-col--priority a{font-weight:600;}
+.footer-col a::after,
+.footer-legal-links a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:2px;
+  height:1px;
+  background:var(--sm-orange);
+  transform:scaleX(0);
+  transform-origin:right;
+  transition:transform .22s ease-out;
+}
+.footer-col a:hover::after,.footer-col a:focus-visible::after,
+.footer-legal-links a:hover::after,.footer-legal-links a:focus-visible::after{
+  transform:scaleX(1);
+  transform-origin:left;
+}
+.footer-col a:hover{color:var(--sm-lime);}
+.footer-legal{
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:36px;
+  margin-top:64px;
+  color:rgba(255,255,255,.43);
+  font-size:14px;
+  line-height:1.5;
+}
+.footer-legal p{margin:0;}
+.footer-legal-links{
+  display:flex;
+  flex-wrap:wrap;
+  gap:22px;
+}
+.footer-legal-links a{
+  position:relative;
+  color:inherit;
+}
+.footer-divider{
+  height:1px;
+  margin-top:70px;
+  background:rgba(255,255,255,.12);
+}
+.brand-signature{
+  display:flex;
+  align-items:baseline;
+  gap:.18em;
+  margin-top:52px;
+  padding-bottom:clamp(40px,5vw,76px);
+  font-size:clamp(96px,11vw,210px);
+  line-height:.88;
+  letter-spacing:-.055em;
+  font-weight:650;
+  white-space:nowrap;
+  transform:translateY(40px);
+  opacity:0;
+  transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1);
+}
+.brand-signature.is-visible{
+  opacity:1;
+  transform:none;
+}
+.signature-intelligence{color:#fff;}
+.signature-everywhere-wrap{
+  position:relative;
+  display:inline-block;
+  color:var(--sm-lime);
+}
+.signature-everywhere{
+  display:block;
+}
+.signature-everywhere--lime{
+  position:relative;
+  z-index:2;
+  color:var(--sm-lime);
+  transform:translate(var(--lime-x,0px),var(--lime-y,0px));
+  transition:transform .18s ease-out;
+}
+.signature-everywhere--orange{
+  position:absolute;
+  inset:0;
+  z-index:1;
+  color:var(--sm-orange);
+  transform:translate(calc(4px + var(--orange-x,0px)),calc(4px + var(--orange-y,0px)));
+  opacity:0;
+  transition:opacity .55s ease-out .13s,transform .18s ease-out;
+}
+.brand-signature.is-visible .signature-everywhere--orange{opacity:1;}
+
+.brand-closing :focus-visible{
+  outline:3px solid var(--sm-lime);
+  outline-offset:5px;
+}
+
+@media(max-width:1100px){
+  .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .brand-signature{
+    flex-direction:column;
+    gap:.02em;
+    white-space:normal;
+    font-size:clamp(72px,11vw,110px);
+  }
+}
+@media(max-width:767px){
+  .brand img{height:34px;max-width:230px;}
+  .interact-intro .icon{width:160px;height:64px;}
+  .closing-cta-wrap{padding:58px 22px 0;}
+  .closing-cta-strip{
+    align-items:flex-start;
+    flex-direction:column;
+    padding:30px 24px;
+  }
+  .closing-partner-btn{width:100%;justify-content:space-between;}
+  .site-footer{padding:64px 22px 32px;}
+  .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:42px 26px;}
+  .footer-col a{font-size:16px;}
+  .footer-legal{
+    align-items:flex-start;
+    flex-direction:column;
+    margin-top:52px;
+  }
+  .footer-legal-links{gap:14px 20px;}
+  .footer-divider{margin-top:52px;}
+  .brand-signature{
+    margin-top:38px;
+    font-size:clamp(54px,17vw,90px);
+    line-height:.9;
+  }
+  .signature-everywhere--orange{
+    transform:translate(calc(2.5px + var(--orange-x,0px)),calc(2.5px + var(--orange-y,0px)));
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .hero__cta::before,.hero__cta::after,
+  .sm-layered-btn::before,.sm-layered-btn::after,
+  .brand-signature,.signature-everywhere{
+    transition:none!important;
+  }
+  .brand-signature{opacity:1;transform:none;}
+  .signature-everywhere--orange{opacity:1;}
+}
+</style>
+
+
+<style id="targeted-revision-v2">
+/* =========================================================
+   TARGETED REVISION V2
+   Scope: Interact logo / Product Philosophy / Closing only
+========================================================= */
+
+/* 1. INTERACT WORDMARK BADGE */
+.interact-intro .interact-logo-badge{
+  position:relative;
+  isolation:isolate;
+  width:clamp(220px,18vw,260px);
+  height:clamp(65px,5.6vw,80px);
+  margin-bottom:26px;
+  padding:12px 22px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:18px;
+  background:#fff;
+  box-shadow:none;
+}
+.interact-intro .interact-logo-badge::before,
+.interact-intro .interact-logo-badge::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:inherit;
+  z-index:-1;
+  pointer-events:none;
+}
+.interact-intro .interact-logo-badge::before{
+  background:#EC672C;
+  transform:translate(-4px,4px);
+}
+.interact-intro .interact-logo-badge::after{
+  background:#ABFC4F;
+  transform:translate(4px,3px);
+}
+.interact-intro .interact-logo-badge .icon{
+  width:100%!important;
+  height:100%!important;
+  margin:0!important;
+  padding:0!important;
+  border-radius:0!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  background:transparent!important;
+  box-shadow:none!important;
+}
+
+/* 2. PRODUCT PHILOSOPHY — BLACK EDITORIAL CHAPTER */
+.philosophy{
+  background:#000!important;
+  color:#fff!important;
+}
+.philosophy .manifesto-scroll,
+.philosophy .manifesto-pin,
+.philosophy .principles-wrap,
+.philosophy .closing{
+  background:#000!important;
+}
+.philosophy .eyebrow{
+  color:#EC672C!important;
+}
+.philosophy .manifesto{
+  color:#fff!important;
+}
+.philosophy .manifesto-word{
+  color:rgba(255,255,255,.24)!important;
+}
+.philosophy .manifesto-word.is-revealed{
+  color:#fff!important;
+}
+.philosophy .manifesto-word.is-accent,
+.philosophy .manifesto-word.is-accent.is-revealed{
+  color:#ABFC4F!important;
+  font-style:italic;
+}
+.philosophy .principles{
+  border-top-color:rgba(255,255,255,.15)!important;
+}
+.philosophy .principle:nth-child(2),
+.philosophy .principle:nth-child(3){
+  border-left-color:rgba(255,255,255,.15)!important;
+}
+.philosophy .principle__index{
+  color:#EC672C!important;
+}
+.philosophy .principle:nth-child(2) .principle__index{
+  color:#ABFC4F!important;
+}
+.philosophy .principle__title{
+  color:#fff!important;
+}
+.philosophy .principle__body{
+  color:rgba(255,255,255,.55)!important;
+}
+.philosophy .closing{
+  border-top-color:rgba(255,255,255,.15)!important;
+}
+.philosophy .closing__tagline{
+  color:#fff!important;
+}
+.philosophy .closing__tagline em{
+  color:#ABFC4F!important;
+}
+.philosophy .closing__cta{
+  color:#fff!important;
+}
+.philosophy .closing__cta-arrow{
+  color:#EC672C!important;
+}
+.philosophy .closing__cta-text::after{
+  background:#EC672C!important;
+}
+.philosophy :focus-visible{
+  outline-color:#ABFC4F!important;
+}
+
+/* Mobile principle dividers retain black-section contrast. */
+@media(max-width:899px){
+  .philosophy .principle:nth-child(2),
+  .philosophy .principle:nth-child(3){
+    border-left:0!important;
+    border-top-color:rgba(255,255,255,.15)!important;
+  }
+}
+
+/* 3. CLOSING HIERARCHY — WORDMARK FIRST, TAGLINE SECOND */
+.brand-closing{
+  overflow-x:hidden!important;
+}
+.brand-signature{
+  display:block!important;
+  width:100%!important;
+  margin-top:52px!important;
+  padding-bottom:clamp(44px,6vw,84px)!important;
+  font-size:initial!important;
+  line-height:normal!important;
+  letter-spacing:normal!important;
+  font-weight:initial!important;
+  white-space:normal!important;
+  transform:translateY(34px);
+  opacity:0;
+  transition:opacity .7s cubic-bezier(.22,1,.36,1),
+             transform .7s cubic-bezier(.22,1,.36,1);
+}
+.brand-signature.is-visible{
+  opacity:1;
+  transform:none;
+}
+.closing-wordmark-wrap{
+  width:min(90%,1320px);
+  max-width:100%;
+  overflow:hidden;
+}
+.closing-wordmark{
+  display:block;
+  width:100%;
+  height:auto;
+  max-width:100%;
+  object-fit:contain;
+  object-position:left center;
+}
+.closing-tagline{
+  display:flex;
+  align-items:baseline;
+  flex-wrap:wrap;
+  gap:.28em;
+  margin:clamp(14px,1.5vw,24px) 0 0;
+  padding:0;
+  color:#fff;
+  font-size:clamp(28px,3vw,52px);
+  font-weight:540;
+  line-height:1.08;
+  letter-spacing:-.035em;
+}
+.signature-intelligence{
+  color:#fff!important;
+}
+.signature-everywhere-wrap{
+  position:relative;
+  display:inline-block;
+  color:#ABFC4F!important;
+}
+.signature-everywhere{
+  display:block;
+  font-style:normal!important;
+}
+.signature-everywhere--lime{
+  position:relative;
+  z-index:2;
+  color:#ABFC4F!important;
+  transform:translate(var(--lime-x,0px),var(--lime-y,0px));
+  transition:transform .18s ease-out;
+}
+.signature-everywhere--orange{
+  position:absolute;
+  inset:0;
+  z-index:1;
+  color:#EC672C!important;
+  transform:translate(calc(3px + var(--orange-x,0px)),
+                      calc(3px + var(--orange-y,0px)));
+  opacity:0;
+  transition:opacity .45s ease-out .12s,transform .18s ease-out;
+}
+.brand-signature.is-visible .signature-everywhere--orange{
+  opacity:1;
+}
+
+/* Keep the utility footer hierarchy compact before the large mark. */
+.footer-divider{
+  margin-top:64px!important;
+}
+
+@media(max-width:1100px){
+  .closing-wordmark-wrap{
+    width:min(90%,1000px);
+  }
+  .closing-tagline{
+    font-size:clamp(30px,4.4vw,46px);
+  }
+}
+@media(max-width:767px){
+  .interact-intro .interact-logo-badge{
+    width:min(245px,72vw);
+    height:68px;
+    padding:11px 18px;
+    border-radius:16px;
+  }
+  .interact-intro .interact-logo-badge::before{
+    transform:translate(-3px,3px);
+  }
+  .interact-intro .interact-logo-badge::after{
+    transform:translate(3px,2px);
+  }
+
+  .brand-signature{
+    margin-top:38px!important;
+    padding-bottom:42px!important;
+  }
+  .closing-wordmark-wrap{
+    width:100%;
+    max-width:calc(100vw - 44px);
+  }
+  .closing-wordmark{
+    width:100%;
+    max-width:100%;
+  }
+  .closing-tagline{
+    max-width:calc(100vw - 44px);
+    margin-top:16px;
+    font-size:clamp(28px,9vw,42px);
+    line-height:1.02;
+  }
+  .signature-everywhere--orange{
+    transform:translate(calc(2px + var(--orange-x,0px)),
+                        calc(2px + var(--orange-y,0px)));
+  }
+}
+@media(max-width:420px){
+  .closing-tagline{
+    display:block;
+  }
+  .signature-everywhere-wrap{
+    display:table;
+    margin-top:5px;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .brand-signature{
+    opacity:1!important;
+    transform:none!important;
+    transition:none!important;
+  }
+  .signature-everywhere--orange{
+    opacity:1!important;
+  }
+}
+</style>
+
+
+<style id="targeted-revision-v3">
+/* =========================================================
+   TARGETED REVISION V3
+   1) Interact showcase feature colors
+   2) Closing Superminds colored transparent logo + tighter spacing
+========================================================= */
+
+/* INTERACT SHOWCASE — feature color cards */
+.interact-showcase .if1{
+  background:#EC672C!important;
+  color:#FFFFFF!important;
+}
+.interact-showcase .if1 .fn,
+.interact-showcase .if1 h3,
+.interact-showcase .if1 p{
+  color:#FFFFFF!important;
+}
+
+.interact-showcase .if2{
+  background:#ABFC4F!important;
+  color:#080808!important;
+}
+.interact-showcase .if2 .fn,
+.interact-showcase .if2 h3,
+.interact-showcase .if2 p{
+  color:#080808!important;
+}
+
+/* Keep flat feature cards solid — no extra blue/white radial color wash */
+.interact-showcase .if1,
+.interact-showcase .if2{
+  background-image:none!important;
+}
+
+/* CLOSING — use supplied orange/lime Superminds wordmark directly */
+.closing-wordmark-wrap{
+  margin-top:0!important;
+  width:min(90%,1320px)!important;
+}
+.closing-wordmark{
+  display:block;
+  width:100%!important;
+  height:auto!important;
+  max-width:100%!important;
+  object-fit:contain!important;
+  object-position:left center!important;
+  background:transparent!important;
+}
+
+/* Pull the brand closer to the utility footer / divider above */
+.brand-signature{
+  margin-top:24px!important;
+}
+.footer-divider{
+  margin-top:46px!important;
+}
+
+/* Keep tagline comfortably close to the wordmark */
+.closing-tagline{
+  margin-top:12px!important;
+}
+
+@media(max-width:1100px){
+  .closing-wordmark-wrap{
+    width:min(92%,1000px)!important;
+  }
+  .brand-signature{
+    margin-top:22px!important;
+  }
+}
+
+@media(max-width:767px){
+  .closing-wordmark-wrap{
+    width:100%!important;
+    max-width:calc(100vw - 44px)!important;
+  }
+  .brand-signature{
+    margin-top:18px!important;
+  }
+  .footer-divider{
+    margin-top:38px!important;
+  }
+  .closing-tagline{
+    margin-top:10px!important;
+  }
+}
+</style>
+
+</head>
+<body>
+
+<script id="site-content-config">
+/* ========================================
+   CONTENT / CONFIG
+   Replace placeholder values before production
+======================================== */
+const SITE_CONTENT = {
+  partnerUrl: "#",
+  reelme: {
+    googlePlay: "https://play.google.com/store/apps/details?id=reelme.ai.video.generator",
+    appStore: "https://apps.apple.com/app/id6745781406",
+    web: "#"
+  },
+  interact: {
+    googlePlay: "#",
+    appStore: "https://apps.apple.com/app/interact-ai-language-tutor/id6770473192"
+  },
+  company: {
+    email: "PLACEHOLDER",
+    partnershipEmail: "PLACEHOLDER",
+    address: "PLACEHOLDER"
+  },
+  social: {
+    linkedin: "#",
+    instagram: "#",
+    youtube: "#",
+    tiktok: "#"
+  }
+};
+</script>
+
+  <header class="site-header"><nav aria-label="Primary navigation" class="nav">
+<a aria-label="Superminds home" class="brand" href="#"><img alt="Superminds" src="assets/asset-001-88649e56ac5800cc.png"/></a>
+<div class="nav__links"><a class="nav__link" href="#products">Products</a><a class="nav__link jobs-link" href="#jobs"><span>Jobs</span><span aria-label="Open positions" class="jobs-badge">7</span></a><a class="nav__link" href="#contact">Contact Us</a></div>
+<div aria-hidden="true" class="nav__spacer"></div>
+<button aria-controls="mobileMenu" aria-expanded="false" aria-label="Open navigation menu" class="menu-toggle" id="menuToggle" type="button"><span aria-hidden="true" class="menu-toggle__lines"></span></button>
+</nav></header>
+  <div aria-hidden="true" class="mobile-menu" id="mobileMenu"><div class="mobile-menu__inner"><nav aria-label="Mobile navigation" class="mobile-menu__links"><a class="mobile-menu__link" href="#products">Products</a><a class="mobile-menu__link" href="#jobs">Jobs <span aria-label="Open positions" class="jobs-badge">7</span></a><a class="mobile-menu__link" href="#contact">Contact Us</a></nav></div></div>
+
+  <main>
+    <section aria-labelledby="heroTitle" class="hero">
+<video autoplay="" class="hero__video" id="heroVideo" loop="" muted="" playsinline="" preload="metadata"><source src="assets/asset-002-c88ad05986579432.mp4" type="video/mp4"/></video>
+<div aria-hidden="true" class="hero__overlay"></div><div aria-hidden="true" class="hero__vignette"></div>
+<div class="hero__inner"><div class="hero__content">
+<h1 class="hero__title" id="heroTitle"><span class="hero__title-line">Building Minds</span><span class="hero__title-line">Behind Mobile AI</span></h1>
+<p class="hero__subheadline">We build intelligent mobile experiences that help millions of people create, learn, and connect every day.</p>
+<div class="hero__cta-wrap"><!-- TODO: REPLACE WITH VERIFIED PARTNERSHIP / CONTACT URL --><a class="hero__cta" data-site-link="partner" href="#"><span>Partner With Us</span><svg aria-hidden="true" fill="none" viewbox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></a></div>
+</div></div>
+<a aria-label="Scroll to products" class="scroll-cue" href="#products"><span>Discover</span><svg aria-hidden="true" fill="none" viewbox="0 0 24 24"><path d="m7 9 5 5 5-5" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg></a>
+<button aria-label="Pause background video" aria-pressed="false" class="video-control" id="videoControl" type="button"><svg aria-hidden="true" class="icon-pause" viewbox="0 0 24 24"><rect height="14" rx="1" width="4" x="6.5" y="5"></rect><rect height="14" rx="1" width="4" x="13.5" y="5"></rect></svg><svg aria-hidden="true" class="icon-play" viewbox="0 0 24 24"><path d="M8 5.7v12.6c0 .8.9 1.3 1.6.9l9.2-6.3a1.1 1.1 0 0 0 0-1.8L9.6 4.8A1.1 1.1 0 0 0 8 5.7Z"></path></svg></button>
+</section>
+  </main>
+
+  <main id="products">
+<section class="product-intro reelme-intro" data-intro="" id="reelme-product">
+<div class="intro-sticky"><div class="product-grid">
+<div class="copy">
+<!-- REELME APP ICON — source: reelme_app_icon.png; replace src here to update the icon --><img alt="ReelMe icon" class="icon fade" src="assets/asset-003-e232536e815dc381.png" style="--s:0"/>
+<h2 class="name fade" style="--s:1">ReelMe AI</h2>
+<p class="tag fade" style="--s:2">AI Photo &amp; Video Generator</p>
+<p class="desc fade" style="--s:3">Turn a single photo into viral, studio-grade visuals in seconds. With smart template matching and rock-solid identity consistency, creating trending content takes zero effort.</p>
+<p class="punch fade" style="--s:4">One photo. Zero editing. <em>Infinite virality.</em></p>
+<div class="store-row fade" style="--s:5"><!-- VERIFIED REELME GOOGLE PLAY URL --><a class="store" data-site-link="reelme.googlePlay" href="https://play.google.com/store/apps/details?id=reelme.ai.video.generator" target="_blank" rel="noopener noreferrer"><span><small>GET IT ON</small><strong>Google Play</strong></span></a><!-- VERIFIED REELME APP STORE URL --><a class="store" data-site-link="reelme.appStore" href="https://apps.apple.com/app/id6745781406" target="_blank" rel="noopener noreferrer"><span><small>DOWNLOAD ON THE</small><strong>App Store</strong></span></a></div>
+<!-- TODO: REPLACE WITH VERIFIED REELME WEB URL --><a class="web fade" data-site-link="reelme.web" href="#" style="--s:6">See On Web ↗</a>
+</div>
+<div class="phone-col"><div class="phone" data-phone=""><div class="screen"><img alt="ReelMe interface" src="assets/asset-004-76308bbd381679fd.webp"/></div><div class="frame"></div></div></div>
+<aside class="proof"><!-- TODO: REPLACE WITH VERIFIED REELME CLAIM --><!-- TODO: REPLACE WITH VERIFIED DOWNLOAD COUNT --><!-- TODO: REPLACE WITH VERIFIED RATING --><!-- TODO: REPLACE WITH VERIFIED REELME PRODUCT METRIC --><div class="claim fade">Verified product claim pending</div><div class="metric fade"><span class="mv">—</span><span class="ml">Downloads</span></div><div class="metric fade"><div class="rating"><span class="mv">—</span><span class="stars">★★★★★</span></div><span class="ml">Store rating</span></div><div class="metric fade"><span class="mv">—</span><span class="ml">Photos created</span></div></aside>
+</div></div>
+</section>
+<section class="showcase reelme-showcase" data-showcase="">
+<div class="show-sticky"><header class="show-head"><p class="eyebrow">FEATURE SHOWCASE</p><h2 class="headline">From one photo to <em>scroll-stopping content</em> — in seconds</h2></header>
+<div class="viewport"><div class="track" data-track="">
+<article class="card moving"><img alt="ReelMe AI video" class="media" src="assets/asset-005-700de50817db9e2f.gif"/><div class="label"><strong>Photo to motion</strong><span>AI Video</span></div></article>
+<article class="card flat rf1"><div><span class="fn">Feature 01</span><h3>Smart<br/>Templates</h3><span class="fs">500+</span><p>Trending styles, automatically matched to your photo.</p></div></article>
+<article class="card shot"><img alt="ReelMe gallery" class="media" src="assets/asset-006-2bbe6c4f236dfcfe.jpg"/><div class="label"><strong>Daily inspiration</strong><span>Gallery</span></div></article>
+<article class="card moving"><img alt="ReelMe AI photo" class="media" src="assets/asset-007-91ea72fcac8d4c09.jpg"/><div class="label"><strong>One tap, new world</strong><span>AI Photo</span></div></article>
+<article class="card flat rf2"><div><span class="fn">Feature 02</span><h3>Identity<br/>Lock</h3><p>You stay you — in every style, every frame.</p></div></article>
+<article class="card shot"><img alt="ReelMe AI tools" class="media" src="assets/asset-008-100e7e3721418433.jpg"/><div class="label"><strong>More ways to create</strong><span>AI Tools</span></div></article>
+</div></div></div>
+</section>
+<section class="product-intro interact-intro" data-intro="" id="interact-product">
+<div class="intro-sticky"><div class="product-grid">
+<div class="copy">
+<!-- INTERACT APP ICON — source: interact app_icon(1).png; replace src here to update the icon --><div class="interact-logo-badge fade" style="--s:0" aria-label="Interact.ai logo"><img alt="Interact icon" class="icon" src="assets/asset-009-fc82e2e724689515.png" style="--s:0"/></div>
+<h2 class="name fade" style="--s:1">Interact AI</h2>
+<p class="tag fade" style="--s:2">AI English Speaking Partner</p>
+<p class="desc fade" style="--s:3">Transform English practice into real-time conversations with intelligent AI partners. Adapt to your skill level, correct mistakes instantly, and build speaking confidence anywhere—no human tutor needed.</p>
+<p class="punch fade" style="--s:4"><strong>Speak effortlessly.</strong> <em>Master languages naturally.</em></p>
+<div class="store-row fade" style="--s:5"><!-- TODO: REPLACE WITH VERIFIED INTERACT GOOGLE PLAY URL --><a class="store" data-site-link="interact.googlePlay" href="#"><span><small>GET IT ON</small><strong>Google Play</strong></span></a><!-- VERIFIED INTERACT APP STORE URL --><a class="store" data-site-link="interact.appStore" href="https://apps.apple.com/app/interact-ai-language-tutor/id6770473192" target="_blank" rel="noopener noreferrer"><span><small>DOWNLOAD ON THE</small><strong>App Store</strong></span></a></div>
+</div>
+<div class="phone-col"><div class="phone" data-phone=""><div class="screen"><img alt="Interact interface" src="assets/asset-010-5c0ef21c14a2b131.webp"/></div><div class="frame"></div></div></div>
+<aside class="proof"><!-- TODO: REPLACE WITH VERIFIED INTERACT CLAIM --><!-- TODO: REPLACE WITH VERIFIED DOWNLOAD COUNT --><!-- TODO: REPLACE WITH VERIFIED RATING --><!-- TODO: REPLACE WITH VERIFIED INTERACT PRODUCT METRIC --><div class="claim fade">Verified product claim pending</div><div class="metric fade"><span class="mv">—</span><span class="ml">Downloads</span></div><div class="metric fade"><div class="rating"><span class="mv">—</span><span class="stars">★★★★★</span></div><span class="ml">Store rating</span></div><div class="metric fade"><span class="mv">—</span><span class="ml">Conversations</span></div></aside>
+</div></div>
+</section>
+<section class="showcase interact-showcase" data-showcase="">
+<div class="show-sticky"><header class="show-head"><p class="eyebrow">FEATURE SHOWCASE</p><h2 class="headline">Real conversations. <em>Instant corrections.</em> Zero pressure.</h2></header>
+<div class="viewport"><div class="track" data-track="">
+<article class="card moving"><img alt="Interact role-play animation" class="media" src="assets/asset-011-e8477b4e077fb49b.gif"/><div class="label"><strong>Talk naturally</strong><span>Role Play</span></div></article>
+<article class="card flat if1"><div><span class="fn">Feature 01</span><h3>Instant<br/>Corrections</h3><p>Mistakes fixed the moment you make them.</p></div></article>
+<article class="card shot"><img alt="Interact situations" class="media" src="assets/asset-012-bda376a35a7c04f5.jpg"/><div class="label"><strong>All types of situations</strong><span>Scenarios</span></div></article>
+<article class="card moving"><img alt="Interact study path" class="media" src="assets/asset-013-3ed448e2f5958923.jpg"/><div class="label"><strong>Your learning path</strong><span>Adaptive</span></div></article>
+<article class="card flat if2"><div><span class="fn">Feature 02</span><h3>Adaptive<br/>Difficulty</h3><p>Conversations that grow with your level.</p></div></article>
+<article class="card shot"><img alt="Interact brand screen" class="media" src="assets/asset-014-ce8aaa6bd6909d69.jpg"/><div class="label"><strong>Built for confidence</strong><span>Interact AI</span></div></article>
+</div></div></div>
+</section>
+
+</main>
+
+  <section aria-labelledby="philosophyManifesto" class="philosophy">
+<div class="manifesto-scroll" id="manifestoScroll">
+<div class="manifesto-pin">
+<div class="container">
+<p class="eyebrow">OUR PHILOSOPHY</p>
+<h2 aria-label="Millions of users. One obsession: products that earn their place on your home screen." class="manifesto" id="philosophyManifesto">
+<span aria-hidden="true" id="manifestoWords"></span>
+</h2>
+</div>
+</div>
+</div>
+<div class="container principles-wrap">
+<div class="principles" id="principles">
+<article class="principle">
+<span aria-hidden="true" class="principle__index">01</span>
+<h3 class="principle__title">BUILD SMARTER. ITERATE FASTER.</h3>
+<p class="principle__body">
+              Every release is a hypothesis. Data decides, not opinions.
+              We iterate in days, not quarters.
+            </p>
+</article>
+<article class="principle">
+<span aria-hidden="true" class="principle__index">02</span>
+<h3 class="principle__title">USERS FIRST. ALWAYS.</h3>
+<p class="principle__body">
+              We build for the person, not the metric. Retention follows
+              when the product genuinely helps.
+            </p>
+</article>
+<article class="principle">
+<span aria-hidden="true" class="principle__index">03</span>
+<h3 class="principle__title">HOME-SCREEN WORTHY.</h3>
+<p class="principle__body">
+              Technology is the how, never the why. We use cutting-edge AI
+              to solve real, everyday problems.
+            </p>
+</article>
+</div>
+</div>
+<div class="container">
+<div class="closing" id="closing">
+<p class="closing__tagline">
+            Built to be used. <em>Daily.</em>
+</p>
+<a class="closing__cta" href="#">
+<span class="closing__cta-text">See how we work</span>
+<span aria-hidden="true" class="closing__cta-arrow">↗</span>
+</a>
+</div>
+</div>
+</section>
+
+  <section aria-labelledby="teamTitle" class="team" id="jobs">
+<div class="team__header">
+<div>
+<p class="team__eyebrow">THE TEAM</p>
+<h2 class="team__title" id="teamTitle">Small teams. Outsized impact.</h2>
+<p class="team__sub">
+            No layers, no waiting your turn. At Superminds, ownership starts on day one —
+            and careers move as fast as the products we ship.
+          </p>
+</div>
+<div aria-label="Carousel controls" class="team__controls">
+<button aria-label="Previous cards" class="team__arrow" id="teamPrev" type="button">
+<svg aria-hidden="true" viewbox="0 0 24 24">
+<path d="M15 5 8 12l7 7M8 12h10"></path>
+</svg>
+</button>
+<button aria-label="Next cards" class="team__arrow" id="teamNext" type="button">
+<svg aria-hidden="true" viewbox="0 0 24 24">
+<path d="m9 5 7 7-7 7M16 12H6"></path>
+</svg>
+</button>
+</div>
+</div>
+<div aria-label="Team stories carousel" class="team__viewport" id="teamViewport" tabindex="0">
+<div class="team__track">
+<article class="team-card">
+<div class="team-card__media">
+<img alt="Superminds team collaborating around a dashboard presentation" src="assets/asset-015-22ffa5eeb06af6d5.png"/>
+</div>
+<div class="team-card__body">
+<p class="team-card__meta">Product &amp; Data</p>
+<h2 class="team-card__name">Ownership starts in the room.</h2>
+<p class="team-card__story">
+                Cross-functional teams turn one dashboard into decisions across product,
+                growth, and operations — often within the same working session.
+              </p>
+</div>
+</article>
+<article class="team-card team-card--culture">
+<div class="team-card__media">
+<img alt="Large Superminds team group photo in the office" src="assets/asset-016-e4ade2c913b1c46d.jpg"/>
+<p class="team-card__caption">
+                One office. Dozens of builders. Millions of user moments.
+              </p>
+</div>
+</article>
+<article class="team-card">
+<div class="team-card__media">
+<span class="team-card__badge">Leadership in action</span>
+<img alt="Technology leaders speaking at an app developer forum" src="assets/asset-017-0c8c7445af84e88c.jpg"/>
+</div>
+<div class="team-card__body">
+<p class="team-card__meta">Industry Perspective</p>
+<h2 class="team-card__name">Builders who stay close to the market.</h2>
+<p class="team-card__story">
+                Product thinking extends beyond the office — from developer forums
+                to the decisions that shape the next release.
+              </p>
+</div>
+</article>
+<article class="team-card team-card--wide">
+<div class="team-card__media">
+<img alt="Apero leadership team at the 2026 summer trip" src="assets/asset-018-33724c9e68a6d47d.png"/>
+</div>
+<div class="team-card__body">
+<p class="team-card__meta">Culture Snapshot · 2026</p>
+<h2 class="team-card__name">Shared ambition, built together.</h2>
+<p class="team-card__story">
+                The work moves quickly, but the strongest teams still make time
+                to reset, reconnect, and rise to the next challenge together.
+              </p>
+</div>
+</article>
+<article class="team-card team-card--feature">
+<div class="team-card__media">
+<img alt="Team members discussing product analytics in a meeting room" src="assets/asset-015-22ffa5eeb06af6d5.png"/>
+</div>
+<div class="team-card__body">
+<p class="team-card__meta">How we work</p>
+<h2 class="team-card__name">Small room. Real decisions.</h2>
+<p class="team-card__story">
+                Strategy stays close to execution. The people reading the numbers
+                are often the same people shipping the next experiment.
+              </p>
+</div>
+</article>
+<article class="team-card team-card--culture">
+<div class="team-card__media">
+<img alt="Panel discussion at a technology industry event" src="assets/asset-017-0c8c7445af84e88c.jpg"/>
+<p class="team-card__caption">
+                Building products — and helping shape the conversations around them.
+              </p>
+</div>
+</article>
+<article class="team-card">
+<div class="team-card__media">
+<img alt="Superminds team standing together in the office" src="assets/asset-016-e4ade2c913b1c46d.jpg"/>
+</div>
+<div class="team-card__body">
+<p class="team-card__meta">Team Scale</p>
+<h2 class="team-card__name">Different disciplines. One product standard.</h2>
+<p class="team-card__story">
+                Engineering, design, growth, and operations work as one team —
+                aligned by the same question: will users come back tomorrow?
+              </p>
+</div>
+</article>
+</div>
+</div>
+<div aria-hidden="true" class="team__progress-wrap">
+<div class="team__progress">
+<div class="team__progress-bar" id="teamProgress"></div>
+</div>
+</div>
+<div class="team__closing">
+<p class="team__closing-copy">
+          Build products people choose every day — with people who move just as fast.
+        </p>
+<a class="team__cta" href="#">
+<span class="team__cta-text">Join us</span>
+<span aria-hidden="true" class="team__cta-arrow">↗</span>
+</a>
+</div>
+</section>
+
+<section class="brand-closing" id="contact" aria-labelledby="closingBrandTitle">
+  <div class="closing-cta-wrap">
+    <div class="closing-cta-strip">
+      <p class="closing-cta-copy">Ready to build what's next?</p>
+      <!-- TODO: REPLACE WITH VERIFIED PARTNERSHIP / CONTACT URL -->
+      <a class="closing-partner-btn sm-layered-btn" data-site-link="partner" href="#">
+        <span>Partner With Us</span><span aria-hidden="true" class="sm-btn-arrow">→</span>
+      </a>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <p class="footer-label">COMPANY</p>
+        <!-- TODO: REPLACE WITH VERIFIED ABOUT URL -->
+        <a href="#">About</a>
+        <a href="#jobs">Jobs</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-col footer-col--priority">
+        <p class="footer-label">PRODUCTS</p>
+        <a href="#reelme-product">ReelMe</a>
+        <a href="#interact-product">Interact</a>
+      </div>
+
+      <div class="footer-col footer-col--priority">
+        <p class="footer-label">PARTNERSHIP</p>
+        <!-- TODO: REPLACE WITH VERIFIED PARTNERSHIP / CONTACT URL -->
+        <a data-site-link="partner" href="#">Partner With Us</a>
+        <!-- TODO: REPLACE WITH VERIFIED BUSINESS CONTACT URL -->
+        <a href="#">For Business</a>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-label">FOLLOW</p>
+        <!-- TODO: REPLACE WITH VERIFIED SOCIAL URL -->
+        <a href="#">LinkedIn</a>
+        <!-- TODO: REPLACE WITH VERIFIED SOCIAL URL -->
+        <a href="#">Instagram</a>
+        <!-- TODO: REPLACE WITH VERIFIED SOCIAL URL -->
+        <a href="#">YouTube</a>
+        <!-- TODO: REPLACE WITH VERIFIED SOCIAL URL -->
+        <a href="#">TikTok</a>
+      </div>
+    </div>
+
+    <div class="footer-legal">
+      <div>
+        <p>© 2026 Superminds.<br>All rights reserved.</p>
+      </div>
+      <nav class="footer-legal-links" aria-label="Legal">
+        <!-- TODO: REPLACE WITH VERIFIED PRIVACY POLICY URL -->
+        <a href="#">Privacy Policy</a>
+        <!-- TODO: REPLACE WITH VERIFIED TERMS URL -->
+        <a href="#">Terms</a>
+        <!-- TODO: REPLACE WITH VERIFIED COOKIE POLICY URL -->
+        <a href="#">Cookie Preferences</a>
+      </nav>
+    </div>
+
+    <div class="footer-divider" aria-hidden="true"></div>
+
+    
+<div class="brand-signature" id="closingBrandTitle" aria-label="Superminds. Intelligence. Everywhere.">
+  <div class="closing-wordmark-wrap">
+    <img
+      class="closing-wordmark"
+      src="assets/asset-019-2bd8cab26fe0258b.png"
+      alt="Superminds"
+    >
+  </div>
+  <p class="closing-tagline" aria-label="Intelligence. Everywhere.">
+    <span class="signature-intelligence">Intelligence.</span>
+    <span class="signature-everywhere-wrap">
+      <span aria-hidden="true" class="signature-everywhere signature-everywhere--orange">Everywhere.</span>
+      <span class="signature-everywhere signature-everywhere--lime">Everywhere.</span>
+    </span>
+  </p>
+</div>
+
+  </footer>
+</section>
+
+
+  <script>
+  /* ===== HERO JS ===== */
+  (()=>{"use strict";const video=document.getElementById("heroVideo"),control=document.getElementById("videoControl"),toggle=document.getElementById("menuToggle"),menu=document.getElementById("mobileMenu"),links=menu.querySelectorAll("a");control.addEventListener("click",async()=>{if(video.paused){try{await video.play();control.classList.remove("is-paused");control.setAttribute("aria-label","Pause background video");control.setAttribute("aria-pressed","false")}catch(e){console.warn(e)}}else{video.pause();control.classList.add("is-paused");control.setAttribute("aria-label","Play background video");control.setAttribute("aria-pressed","true")}});const setMenu=open=>{toggle.setAttribute("aria-expanded",String(open));toggle.setAttribute("aria-label",open?"Close navigation menu":"Open navigation menu");menu.classList.toggle("is-open",open);menu.setAttribute("aria-hidden",String(!open));document.body.classList.toggle("menu-open",open)};toggle.addEventListener("click",()=>setMenu(toggle.getAttribute("aria-expanded")!=="true"));links.forEach(link=>link.addEventListener("click",()=>setMenu(false)));document.addEventListener("keydown",e=>{if(e.key==="Escape")setMenu(false)})})();
+
+  /* ===== PRODUCT DEMOS JS ===== */
+  
+(()=>{const reduced=matchMedia("(prefers-reduced-motion:reduce)").matches,mobile=matchMedia("(max-width:767px)"),intros=[...document.querySelectorAll("[data-intro]")],shows=[...document.querySelectorAll("[data-showcase]")],portfolio=document.getElementById("portfolio");let ticking=false;const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));function update(){ticking=false;intros.forEach(intro=>{const r=intro.getBoundingClientRect();intro.classList.toggle("active",r.top<innerHeight*.72&&r.bottom>innerHeight*.28);const p=intro.querySelector("[data-phone]");if(!p||reduced||mobile.matches)return;const s=Math.max(1,r.height-innerHeight),q=clamp(-r.top/s,0,1);let sc=1,o=1,y=0;if(q<.18){const t=q/.18;sc=.92+t*.08;o=t;y=50-t*50}else if(q>.76){const t=(q-.76)/.24;sc=1-t*.08;o=1-t;y=-35*t}p.style.transform=`translateY(${y}px) scale(${sc})`;p.style.opacity=o});shows.forEach(show=>{const r=show.getBoundingClientRect(),t=show.querySelector("[data-track]");if(!t||reduced||mobile.matches)return;const s=Math.max(1,r.height-innerHeight),q=clamp(-r.top/s,0,1);t.style.setProperty("--drift",`${-40+q*80}px`)})}function req(){if(ticking)return;ticking=true;requestAnimationFrame(update)}if("IntersectionObserver"in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("visible")}),{threshold:.2});shows.forEach(s=>io.observe(s));if(portfolio)io.observe(portfolio)}else{shows.forEach(s=>s.classList.add("visible"));if(portfolio)portfolio.classList.add("visible")}addEventListener("scroll",req,{passive:true});addEventListener("resize",req);update()})();
+
+
+  /* ===== PRODUCT PHILOSOPHY JS ===== */
+  
+    (() => {
+      "use strict";
+
+      const sentence =
+        "Millions of users. One obsession: products that earn their place on your home screen.";
+
+      const accentWords = new Set(["earn", "their", "place"]);
+      const manifestoWords = document.getElementById("manifestoWords");
+      const manifestoScroll = document.getElementById("manifestoScroll");
+      const principles = [...document.querySelectorAll(".principle")];
+      const closing = document.getElementById("closing");
+      const reduceMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+      ).matches;
+
+      const words = sentence.split(" ");
+
+      words.forEach((word, index) => {
+        const span = document.createElement("span");
+        span.className = "manifesto-word";
+        span.textContent = word;
+
+        const normalized = word.replace(/[^\w]/g, "").toLowerCase();
+        if (accentWords.has(normalized)) {
+          span.classList.add("is-accent");
+        }
+
+        manifestoWords.appendChild(span);
+
+        if (index < words.length - 1) {
+          manifestoWords.appendChild(document.createTextNode(" "));
+        }
+      });
+
+      const wordSpans = [...document.querySelectorAll(".manifesto-word")];
+
+      if (reduceMotion) {
+        wordSpans.forEach((word) => word.classList.add("is-revealed"));
+        principles.forEach((item) => item.classList.add("is-visible"));
+        closing.classList.add("is-visible");
+        return;
+      }
+
+      let ticking = false;
+
+      const clamp = (value, min, max) =>
+        Math.min(max, Math.max(min, value));
+
+      const updateManifesto = () => {
+        ticking = false;
+
+        const rect = manifestoScroll.getBoundingClientRect();
+        const scrollable = Math.max(1, rect.height - window.innerHeight);
+        const progress = clamp(-rect.top / scrollable, 0, 1);
+        const revealCount = Math.ceil(progress * wordSpans.length);
+
+        wordSpans.forEach((word, index) => {
+          word.classList.toggle("is-revealed", index < revealCount);
+        });
+
+        principles.forEach((principle, index) => {
+          const principleRect = principle.getBoundingClientRect();
+          const visible = principleRect.top < window.innerHeight * 0.60;
+
+          if (visible) {
+            window.setTimeout(() => {
+              principle.classList.add("is-visible");
+            }, index * 150);
+          }
+
+          const number = principle.querySelector(".principle__index");
+          const center =
+            (principleRect.top + principleRect.height / 2) /
+            window.innerHeight;
+          const offset = clamp((0.5 - center) * 16, -8, 8);
+          number.style.transform = `translateY(${offset}px)`;
+        });
+
+        const closingRect = closing.getBoundingClientRect();
+        if (closingRect.top < window.innerHeight * 0.78) {
+          closing.classList.add("is-visible");
+        }
+      };
+
+      const requestUpdate = () => {
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(updateManifesto);
+      };
+
+      updateManifesto();
+      window.addEventListener("scroll", requestUpdate, { passive: true });
+      window.addEventListener("resize", requestUpdate);
+    })();
+  
+
+  /* ===== PEOPLE / TEAM JS ===== */
+  
+    (() => {
+      "use strict";
+
+      const viewport = document.getElementById("teamViewport");
+      const prev = document.getElementById("teamPrev");
+      const next = document.getElementById("teamNext");
+      const progress = document.getElementById("teamProgress");
+      const cards = [...document.querySelectorAll(".team-card")];
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      let pointerDown = false;
+      let startX = 0;
+      let startScroll = 0;
+      let interacted = false;
+      let autoFrame = null;
+
+      const cardStep = () => {
+        const card = viewport.querySelector(".team-card");
+        if (!card) return 420;
+        return card.getBoundingClientRect().width + 22;
+      };
+
+      const updateProgress = () => {
+        const max = viewport.scrollWidth - viewport.clientWidth;
+        const ratio = max > 0 ? viewport.scrollLeft / max : 0;
+        progress.style.width = `${Math.max(8, ratio * 100)}%`;
+      };
+
+      viewport.addEventListener("scroll", updateProgress, { passive: true });
+
+      prev.addEventListener("click", () => {
+        interacted = true;
+        viewport.scrollBy({ left: -cardStep(), behavior: "smooth" });
+      });
+
+      next.addEventListener("click", () => {
+        interacted = true;
+        viewport.scrollBy({ left: cardStep(), behavior: "smooth" });
+      });
+
+      viewport.addEventListener("pointerdown", (event) => {
+        pointerDown = true;
+        interacted = true;
+        startX = event.clientX;
+        startScroll = viewport.scrollLeft;
+        viewport.classList.add("is-dragging");
+        viewport.setPointerCapture(event.pointerId);
+      });
+
+      viewport.addEventListener("pointermove", (event) => {
+        if (!pointerDown) return;
+        const delta = event.clientX - startX;
+        viewport.scrollLeft = startScroll - delta;
+      });
+
+      const stopDrag = () => {
+        pointerDown = false;
+        viewport.classList.remove("is-dragging");
+      };
+
+      viewport.addEventListener("pointerup", stopDrag);
+      viewport.addEventListener("pointercancel", stopDrag);
+      viewport.addEventListener("mouseleave", stopDrag);
+
+      viewport.addEventListener("keydown", (event) => {
+        if (event.key === "ArrowRight") {
+          interacted = true;
+          viewport.scrollBy({ left: cardStep(), behavior: "smooth" });
+        }
+        if (event.key === "ArrowLeft") {
+          interacted = true;
+          viewport.scrollBy({ left: -cardStep(), behavior: "smooth" });
+        }
+      });
+
+      const revealObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            cards.forEach((card, index) => {
+              setTimeout(() => card.classList.add("is-visible"), index * 80);
+            });
+            revealObserver.disconnect();
+          });
+        },
+        { threshold: 0.16 }
+      );
+
+      revealObserver.observe(viewport);
+
+      const autoDrift = () => {
+        if (!reduceMotion && !interacted && window.innerWidth > 900) {
+          const max = viewport.scrollWidth - viewport.clientWidth;
+          if (viewport.scrollLeft < max - 1) {
+            viewport.scrollLeft += 0.3;
+          }
+        }
+        autoFrame = requestAnimationFrame(autoDrift);
+      };
+
+      updateProgress();
+      autoDrift();
+
+      window.addEventListener("beforeunload", () => {
+        if (autoFrame) cancelAnimationFrame(autoFrame);
+      });
+    })();
+  
+  </script>
+
+<script id="master-revision-js">
+(() => {
+  "use strict";
+
+  const resolveSiteLink = (key) => {
+    const parts = key.split(".");
+    let value = SITE_CONTENT;
+    for (const part of parts) value = value?.[part];
+    return typeof value === "string" ? value : "#";
+  };
+
+  document.querySelectorAll("[data-site-link]").forEach((link) => {
+    const key = link.dataset.siteLink;
+    const href = key === "partner" ? SITE_CONTENT.partnerUrl : resolveSiteLink(key);
+    link.setAttribute("href", href || "#");
+  });
+
+  const signature = document.querySelector(".brand-signature");
+  if (signature) {
+    const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduceMotion) {
+      signature.classList.add("is-visible");
+    } else if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            signature.classList.add("is-visible");
+            observer.disconnect();
+          }
+        });
+      }, { threshold: 0.3 });
+      observer.observe(signature);
+    } else {
+      signature.classList.add("is-visible");
+    }
+
+    const wrap = signature.querySelector(".signature-everywhere-wrap");
+    if (wrap && !reduceMotion && matchMedia("(pointer:fine)").matches) {
+      wrap.addEventListener("pointermove", (event) => {
+        const r = wrap.getBoundingClientRect();
+        const nx = ((event.clientX - r.left) / r.width - 0.5) * 2;
+        const ny = ((event.clientY - r.top) / r.height - 0.5) * 2;
+        wrap.style.setProperty("--lime-x", `${nx * 1.2}px`);
+        wrap.style.setProperty("--lime-y", `${ny * 1.2}px`);
+        wrap.style.setProperty("--orange-x", `${nx * -1.2}px`);
+        wrap.style.setProperty("--orange-y", `${ny * -1.2}px`);
+      });
+      wrap.addEventListener("pointerleave", () => {
+        ["--lime-x","--lime-y","--orange-x","--orange-y"].forEach((v) => wrap.style.setProperty(v,"0px"));
+      });
+    }
+  }
+})();
+</script>
+
+</body>
+</html>
